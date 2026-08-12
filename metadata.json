@@ -1,0 +1,6 @@
+{
+  "name": "Lovable Phone UI",
+  "description": "Interactive phone UI app downloaded from lovable-phone-ui repository",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
